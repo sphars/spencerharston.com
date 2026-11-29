@@ -53,13 +53,19 @@ I'll update this as often as I remember.
 - CPU: Intel Core i7-2670QM
 - RAM: 8GB
 - Storage: 128GB SSD + 1TB HDD
-- OS: Ubuntu Server 20.04
+- OS: Ubuntu Server 22.04
 
 ### Home Assistant Server: Raspberry Pi 5
 
 - RAM: 8GB
 - Storage: 128GB Micro SD Card
 - OS: Home Assistant OS
+
+### Steamdeck (LCD)
+
+- RAM: 16GB
+- Storage: 256GB
+- OS: SteamOS
 
 ## Software
 
@@ -82,7 +88,6 @@ See also my Default Applications of [2023](/posts/2023/app-defaults-in-2023), [2
 - Navidrome (music server)
 - Plex (media server)
 - Jellyfin (media server)
-- Redlib (reddit alternative frontend)
 - Audiobookshelf (audiobook server)
 - Home Assistant (smart home)
 
@@ -99,5 +104,4 @@ See also my Default Applications of [2023](/posts/2023/app-defaults-in-2023), [2
 
 - Google Pixel 8
 - Kindle Paperwhite (7th Gen)
-- Steam Deck LCD (256GB)
 - Nintendo Switch

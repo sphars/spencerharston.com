@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-26T12:46:34.293Z",
+  "lastUpdated": "2026-11-29T22:20:28.607Z",
   "current": [
     {
       "title": "The Stand",
@@ -9,11 +9,11 @@
       "coverUrl": "https://covers.openlibrary.org/b/id/15255795-M.jpg"
     },
     {
-      "title": "Old Man's War",
+      "title": "The Ghost Brigades",
       "author": "John Scalzi",
-      "goodreadsId": "203579034",
+      "goodreadsId": "239399",
       "binding": "physical",
-      "coverUrl": "https://covers.openlibrary.org/b/id/14826300-M.jpg"
+      "coverUrl": "https://covers.openlibrary.org/b/id/3367015-M.jpg"
     }
   ],
   "read": [
@@ -1176,6 +1176,15 @@
       "binding": "ebook",
       "coverUrl": "https://covers.openlibrary.org/b/id/6420583-M.jpg",
       "dateRead": "2026-10-22T02:41:24.888Z",
+      "rating": 4
+    },
+    {
+      "title": "Old Man's War",
+      "author": "John Scalzi",
+      "goodreadsId": "203579034",
+      "binding": "physical",
+      "coverUrl": "https://covers.openlibrary.org/b/id/3365280-M.jpg",
+      "dateRead": "2026-11-29",
       "rating": 4
     }
   ],

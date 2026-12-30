@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:20:28.607Z",
+  "lastUpdated": "2026-12-30T03:37:06.485Z",
   "current": [
     {
       "title": "The Stand",
@@ -7,13 +7,6 @@
       "goodreadsId": "56793452",
       "binding": "ebook",
       "coverUrl": "https://covers.openlibrary.org/b/id/15255795-M.jpg"
-    },
-    {
-      "title": "The Ghost Brigades",
-      "author": "John Scalzi",
-      "goodreadsId": "239399",
-      "binding": "physical",
-      "coverUrl": "https://covers.openlibrary.org/b/id/3367015-M.jpg"
     }
   ],
   "read": [
@@ -1186,6 +1179,15 @@
       "coverUrl": "https://covers.openlibrary.org/b/id/3365280-M.jpg",
       "dateRead": "2026-11-29",
       "rating": 4
+    },
+    {
+      "title": "The Ghost Brigades",
+      "author": "John Scalzi",
+      "goodreadsId": "239399",
+      "binding": "physical",
+      "coverUrl": "https://covers.openlibrary.org/b/id/3367015-M.jpg",
+      "dateRead": "2026-12-29",
+      "rating": 3
     }
   ],
   "tbr": [

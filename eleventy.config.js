@@ -63,13 +63,13 @@ export default function (eleventyConfig) {
       fonts: [
         {
           name: "Zalando Sans",
-          data: fs.readFileSync("./node_modules/@fontsource/zalando-sans/files/zalando-sans-latin-400-normal.woff"),
+          data: fs.readFileSync("./node_modules/@fontsource/zalando-sans/files/zalando-sans-latin-400-normal.woff2"),
           weight: 400,
           style: "normal"
         },
         {
           name: "Zalando Sans",
-          data: fs.readFileSync("./node_modules/@fontsource/zalando-sans/files/zalando-sans-latin-700-normal.woff"),
+          data: fs.readFileSync("./node_modules/@fontsource/zalando-sans/files/zalando-sans-latin-700-normal.woff2"),
           weight: 700,
           style: "normal"
         }
